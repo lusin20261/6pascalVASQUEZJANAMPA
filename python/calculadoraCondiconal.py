@@ -15,40 +15,40 @@ while True:
     print("-------------------------------------------------------------------------------------------------")
     opcion = input("ELIGE UNA OPCIÓN: ")
 
-    if opcion == "1"
+    if opcion == "1":
        num1 = input("Ingresa el primer número: ")
        num1 = int(num1)
        num2 = input("Ingresa el segundo número: ")
        num2 = int(num2)
 
-    elif opcion == "2"
+    elif opcion == "2":
          num1 = input("Ingresa el primer número: ")
          num1 = int(num1)
          num2 = input("Ingresa el segundo número: ")
          num2 = int(num2)
 
-    elif opcion == "3"
+    elif opcion == "3":
          num1 = input("Ingresa el primer número: ")
          num1 = int(num1)
          num2 = input("Ingresa el segundo número: ")
          num2 = int(num2)
     
-    elif opcion == "4"
+    elif opcion == "4":
          num1 = input("Ingresa el primer número: ")
          num1 = int(num1)
          num2 = input("Ingresa el segundo número: ")
          num2 = int(num2)
-    elif opcion == "5"
+    elif opcion == "5":
          num1 = input("Ingresa el primer número: ")
          num1 = int(num1)
          num2 = input("Ingresa el segundo número: ")
          num2 = int(num2)
-    elif opcion == "6"
+    elif opcion == "6":
          num1 = input("Ingresa el primer número: ")
          num1 = int(num1)
          num2 = input("Ingresa el segundo número: ")
          num2 = int(num2)
-    elif opcion == "7"
+    elif opcion == "7":
         print("¡Gracias por usar mi calculadora!")
         break
     else:
